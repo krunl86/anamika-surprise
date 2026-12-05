@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17131a">
+<title>A little world for Anamika</title>
+<style>
+:root{--bg:#17131a;--panel:#211a23;--rose:#e8a9b8;--cream:#f7eee8;--muted:#c6b6bd;--gold:#d9bd8c}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#49303e 0%,#211a23 42%,#17131a 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;min-height:100vh}
+.wrap{width:min(760px,100%);margin:auto;padding:28px 20px 56px}
+.top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:11px/1.4 Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.mark{color:var(--rose);font-size:20px}
+.hero{text-align:center;padding:72px 10px 44px}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+h1{font-weight:400;font-size:clamp(42px,9vw,76px);line-height:1.02;margin:20px 0 16px}
+h1 em{color:var(--rose);font-weight:400}
+.sub{font:15px/1.8 Arial,sans-serif;color:var(--muted);max-width:480px;margin:0 auto}
+.ornament{color:var(--gold);font-size:24px;margin:28px 0}
+button{border:1px solid #b77d91;background:linear-gradient(135deg,#8e5268,#633b50);color:white;padding:14px 23px;border-radius:999px;font:12px Arial,sans-serif;letter-spacing:1px;cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.12)}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.section{background:rgba(33,26,35,.78);border:1px solid rgba(232,169,184,.18);border-radius:22px;padding:28px;margin:18px 0;box-shadow:0 18px 50px #0002}
+.kicker{font:10px Arial,sans-serif;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
+h2{font-size:29px;font-weight:400;margin:12px 0;color:var(--cream)}
+p{font:15px/1.85 Arial,sans-serif;color:#ddcfd4}
+.gujarati{font-size:18px;line-height:1.9;color:#f0cbd5}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}
+.reason{min-height:120px;padding:18px;border-radius:16px;background:#2b222d;border:1px solid #ffffff10}
+.reason b{display:block;color:var(--rose);font:11px Arial,sans-serif;letter-spacing:1px;margin-bottom:10px}
+.reason span{font:14px/1.6 Arial,sans-serif;color:#eadde1}
+.reveal{display:none;margin-top:18px;padding:20px;border-left:2px solid var(--rose);background:#ffffff08;border-radius:0 14px 14px 0}
+.reveal.show{display:block;animation:fade .5s ease}
+.note{font-size:16px;line-height:1.9;color:var(--cream)}
+.footer{text-align:center;padding:35px 10px 10px;color:var(--muted);font:12px/1.8 Arial,sans-serif}
+.small{font:11px/1.7 Arial,sans-serif;color:#a995a0}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.hero{padding-top:54px}.section{padding:22px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top"><span>Something made with care</span><span class="mark">✦</span></div>
+  <header class="hero">
+    <div class="eyebrow">A little note for you</div>
+    <h1>For you,<br><em>Anamika.</em></h1>
+    <p class="sub">Not a grand gift. Not a special occasion.<br>Just a small reminder that you matter.</p>
+    <div class="ornament">— ✧ —</div>
+    <button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">OPEN YOUR LITTLE SURPRISE</button>
+  </header>
+
+  <section class="section" id="letter">
+    <div class="kicker">A note from me</div>
+    <h2>Dear Anamika,</h2>
+    <p>I didn't want to send you another routine message today. I wanted to pause, put some thought into something, and make a little moment just for you.</p>
+    <p>There are so many things I appreciate about you — your style, your way of seeing the world, the little details that make you unmistakably you. Sometimes I may not express it in the best way, but that doesn't mean I don't notice.</p>
+    <p class="gujarati">તું ખાસ છે — ફક્ત આજે નહીં, પણ રોજની નાની નાની પળોમાં પણ.</p>
+    <p>Distance means I can't always be there in person. But I can still be thoughtful, intentional, and present in the ways that feel comfortable for both of us.</p>
+    <p>So here's a small thing I made, simply to bring a smile to your face.</p>
+    <p style="color:var(--rose);font-family:Georgia,serif;font-style:italic">With warmth, always.</p>
+  </section>
+
+  <section class="section">
+    <div class="kicker">The little things</div>
+    <h2>Six things worth celebrating about you</h2>
+    <p>Not a checklist, and not flattery for the sake of it. Just a few things I hope you remember.</p>
+    <div class="grid">
+      <div class="reason"><b>01 · YOUR PRESENCE</b><span>You have a way of making an ordinary conversation feel a little less ordinary.</span></div>
+      <div class="reason"><b>02 · YOUR STYLE</b><span>You express yourself in your own way. There's something lovely about that confidence.</span></div>
+      <div class="reason"><b>03 · YOUR INDIVIDUALITY</b><span>You are more than any one role in life. Your own thoughts, dreams and personality matter too.</span></div>
+      <div class="reason"><b>04 · YOUR SMILE</b><span>I hope life gives you plenty of reasons to smile — including the small, unexpected ones.</span></div>
+      <div class="reason"><b>05 · YOUR LITTLE DETAILS</b><span>The things you mention casually can stay with me. I want to listen better and remember more.</span></div>
+      <div class="reason"><b>06 · JUST BEING YOU</b><span>You don't have to perform or prove anything to deserve kindness and appreciation.</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="kicker">A little Gujarati warmth</div>
+    <h2>એક નાની વાત…</h2>
+    <p class="gujarati">ક્યારેક મોટી ભેટ કરતાં નાની લાગણી વધારે સુંદર હોય છે.</p>
+    <p class="gujarati">તારા ચહેરા પર સ્મિત આવે — બસ, આ નાની સરપ્રાઇઝનો હેતુ એટલો જ છે.</p>
+    <p class="small">Sometimes a small, sincere gesture can mean more than a big present. That's all this little surprise is meant to be.</p>
+  </section>
+
+  <section class="section">
+    <div class="kicker">One last thing</div>
+    <h2>A small reminder for today</h2>
+    <p>Whatever today looks like, I hope you make a little space for yourself — for something you enjoy, something that makes you feel refreshed, or simply a quiet moment.</p>
+    <button id="revealBtn" onclick="reveal()">TAP FOR ONE MORE NOTE</button>
+    <div class="reveal" id="finalNote">
+      <p class="note">Anamika, I don't want my care to be only words. I want to keep learning how to show it thoughtfully — through attention, consistency, and actions that respect your time and comfort.</p>
+      <p class="gujarati">આજે તારા માટે એક નાની સ્મિતભરી પળ. ❤️</p>
+      <p class="small">I hope this made you smile.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    Made thoughtfully, just for this moment.<br>
+    <span class="small">A private-feeling keepsake — share only if and when you're comfortable.</span>
+  </footer>
+</main>
+<script>
+function reveal(){
+ const note=document.getElementById('finalNote');
+ note.classList.add('show');
+ document.getElementById('revealBtn').textContent='A LITTLE NOTE, JUST FOR YOU';
+}
+</script>
+</body>
+</html>
