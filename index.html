@@ -1,112 +1,20 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#17131a">
-<title>A little world for Anamika</title>
-<style>
-:root{--bg:#17131a;--panel:#211a23;--rose:#e8a9b8;--cream:#f7eee8;--muted:#c6b6bd;--gold:#d9bd8c}
-*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at 50% 0%,#49303e 0%,#211a23 42%,#17131a 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;min-height:100vh}
-.wrap{width:min(760px,100%);margin:auto;padding:28px 20px 56px}
-.top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:11px/1.4 Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
-.mark{color:var(--rose);font-size:20px}
-.hero{text-align:center;padding:72px 10px 44px}
-.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
-h1{font-weight:400;font-size:clamp(42px,9vw,76px);line-height:1.02;margin:20px 0 16px}
-h1 em{color:var(--rose);font-weight:400}
-.sub{font:15px/1.8 Arial,sans-serif;color:var(--muted);max-width:480px;margin:0 auto}
-.ornament{color:var(--gold);font-size:24px;margin:28px 0}
-button{border:1px solid #b77d91;background:linear-gradient(135deg,#8e5268,#633b50);color:white;padding:14px 23px;border-radius:999px;font:12px Arial,sans-serif;letter-spacing:1px;cursor:pointer;transition:.2s}
-button:hover{transform:translateY(-2px);filter:brightness(1.12)}
-button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-.section{background:rgba(33,26,35,.78);border:1px solid rgba(232,169,184,.18);border-radius:22px;padding:28px;margin:18px 0;box-shadow:0 18px 50px #0002}
-.kicker{font:10px Arial,sans-serif;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
-h2{font-size:29px;font-weight:400;margin:12px 0;color:var(--cream)}
-p{font:15px/1.85 Arial,sans-serif;color:#ddcfd4}
-.gujarati{font-size:18px;line-height:1.9;color:#f0cbd5}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}
-.reason{min-height:120px;padding:18px;border-radius:16px;background:#2b222d;border:1px solid #ffffff10}
-.reason b{display:block;color:var(--rose);font:11px Arial,sans-serif;letter-spacing:1px;margin-bottom:10px}
-.reason span{font:14px/1.6 Arial,sans-serif;color:#eadde1}
-.reveal{display:none;margin-top:18px;padding:20px;border-left:2px solid var(--rose);background:#ffffff08;border-radius:0 14px 14px 0}
-.reveal.show{display:block;animation:fade .5s ease}
-.note{font-size:16px;line-height:1.9;color:var(--cream)}
-.footer{text-align:center;padding:35px 10px 10px;color:var(--muted);font:12px/1.8 Arial,sans-serif}
-.small{font:11px/1.7 Arial,sans-serif;color:#a995a0}
-@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-@media(max-width:520px){.grid{grid-template-columns:1fr}.hero{padding-top:54px}.section{padding:22px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
-<main class="wrap">
-  <div class="top"><span>Something made with care</span><span class="mark">✦</span></div>
-  <header class="hero">
-    <div class="eyebrow">A little note for you</div>
-    <h1>For you,<br><em>Anamika.</em></h1>
-    <p class="sub">Not a grand gift. Not a special occasion.<br>Just a small reminder that you matter.</p>
-    <div class="ornament">— ✧ —</div>
-    <button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">OPEN YOUR LITTLE SURPRISE</button>
-  </header>
-
-  <section class="section" id="letter">
-    <div class="kicker">A note from me</div>
-    <h2>Dear Anamika,</h2>
-    <p>I didn't want to send you another routine message today. I wanted to pause, put some thought into something, and make a little moment just for you.</p>
-    <p>There are so many things I appreciate about you — your style, your way of seeing the world, the little details that make you unmistakably you. Sometimes I may not express it in the best way, but that doesn't mean I don't notice.</p>
-    <p class="gujarati">તું ખાસ છે — ફક્ત આજે નહીં, પણ રોજની નાની નાની પળોમાં પણ.</p>
-    <p>Distance means I can't always be there in person. But I can still be thoughtful, intentional, and present in the ways that feel comfortable for both of us.</p>
-    <p>So here's a small thing I made, simply to bring a smile to your face.</p>
-    <p style="color:var(--rose);font-family:Georgia,serif;font-style:italic">With warmth, always.</p>
-  </section>
-
-  <section class="section">
-    <div class="kicker">The little things</div>
-    <h2>Six things worth celebrating about you</h2>
-    <p>Not a checklist, and not flattery for the sake of it. Just a few things I hope you remember.</p>
-    <div class="grid">
-      <div class="reason"><b>01 · YOUR PRESENCE</b><span>You have a way of making an ordinary conversation feel a little less ordinary.</span></div>
-      <div class="reason"><b>02 · YOUR STYLE</b><span>You express yourself in your own way. There's something lovely about that confidence.</span></div>
-      <div class="reason"><b>03 · YOUR INDIVIDUALITY</b><span>You are more than any one role in life. Your own thoughts, dreams and personality matter too.</span></div>
-      <div class="reason"><b>04 · YOUR SMILE</b><span>I hope life gives you plenty of reasons to smile — including the small, unexpected ones.</span></div>
-      <div class="reason"><b>05 · YOUR LITTLE DETAILS</b><span>The things you mention casually can stay with me. I want to listen better and remember more.</span></div>
-      <div class="reason"><b>06 · JUST BEING YOU</b><span>You don't have to perform or prove anything to deserve kindness and appreciation.</span></div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="kicker">A little Gujarati warmth</div>
-    <h2>એક નાની વાત…</h2>
-    <p class="gujarati">ક્યારેક મોટી ભેટ કરતાં નાની લાગણી વધારે સુંદર હોય છે.</p>
-    <p class="gujarati">તારા ચહેરા પર સ્મિત આવે — બસ, આ નાની સરપ્રાઇઝનો હેતુ એટલો જ છે.</p>
-    <p class="small">Sometimes a small, sincere gesture can mean more than a big present. That's all this little surprise is meant to be.</p>
-  </section>
-
-  <section class="section">
-    <div class="kicker">One last thing</div>
-    <h2>A small reminder for today</h2>
-    <p>Whatever today looks like, I hope you make a little space for yourself — for something you enjoy, something that makes you feel refreshed, or simply a quiet moment.</p>
-    <button id="revealBtn" onclick="reveal()">TAP FOR ONE MORE NOTE</button>
-    <div class="reveal" id="finalNote">
-      <p class="note">Anamika, I don't want my care to be only words. I want to keep learning how to show it thoughtfully — through attention, consistency, and actions that respect your time and comfort.</p>
-      <p class="gujarati">આજે તારા માટે એક નાની સ્મિતભરી પળ. ❤️</p>
-      <p class="small">I hope this made you smile.</p>
-    </div>
-  </section>
-
-  <footer class="footer">
-    Made thoughtfully, just for this moment.<br>
-    <span class="small">A private-feeling keepsake — share only if and when you're comfortable.</span>
-  </footer>
-</main>
-<script>
-function reveal(){
- const note=document.getElementById('finalNote');
- note.classList.add('show');
- document.getElementById('revealBtn').textContent='A LITTLE NOTE, JUST FOR YOU';
-}
-</script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fff0f5"><meta name="robots" content="noindex,nofollow"><title>Before I became me, there was you</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3ccdd;color:#492b38;font-family:Georgia,serif;color-scheme:light}main{max-width:760px;margin:auto;min-height:100dvh;padding:20px;background:radial-gradient(ellipse at top,#fff9f4,#fce5ed 65%,#f3ccdd);position:relative;overflow:hidden;text-align:center}h1,h2{color:#70243f;font-weight:400;line-height:1.16;margin:18px 0}h1{font-size:clamp(37px,7vw,55px)}h2{font-size:clamp(29px,5vw,38px)}p{font-size:17px;line-height:1.85;margin:15px auto;max-width:480px;color:#492b38}small{color:#873553;font:10px Arial;letter-spacing:2.5px;text-transform:uppercase}.guj{color:#913d63;font-size:19px}button{background:#873553;color:white;border:1px solid #873553;border-radius:40px;padding:14px 23px;font:13px Arial;cursor:pointer;margin:7px;box-shadow:0 5px 16px #87355322}button:focus-visible{outline:3px solid #70243f;outline-offset:3px}.quiet{background:#fff8f5;color:#70243f;border-color:#c58ba5;padding:9px 13px;font-size:11px;box-shadow:none}.paper{background:#fffaf7;border:1px solid #e7c0cd;padding:22px 17px;border-radius:15px;margin:20px auto;max-width:500px;box-shadow:0 10px 35px #87355312}.page{position:relative;z-index:2;min-height:470px;padding:28px 4px;animation:turn .8s ease;transform-origin:left center}.art{font-size:68px;line-height:1.4;animation:float 3s ease-in-out infinite;margin:14px auto}.top,.bottom{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center}.progress{height:3px;background:#dfb3c5;margin:14px 0;border-radius:4px}.progress i{height:3px;display:block;background:#873553;transition:width .5s;border-radius:4px}.petal{position:fixed;pointer-events:none;top:-35px;animation:fall linear infinite;opacity:.3;color:#ad5c80}.burst{position:fixed;pointer-events:none;z-index:8;animation:burst 1.5s forwards;color:#bd6389;font-size:24px}.gift{background:#fffaf7;color:#70243f;border-radius:14px;padding:15px;min-width:95px}.gift span{display:block;font-size:32px;margin-bottom:8px}.gifts{display:flex;flex-wrap:wrap;justify-content:center}.ornament{color:#a47c50;font-size:23px;margin:12px}.signature{color:#913d63;font-style:italic}[hidden]{display:none!important}.count{color:#70243f;font:12px Arial}.frame{border:1px solid #c58ba544;padding:10px;border-radius:14px}.paper p:first-child{margin-top:0}.paper p:last-child{margin-bottom:0}@keyframes turn{from{opacity:0;transform:perspective(900px) rotateY(-8deg) translateX(12px)}to{opacity:1;transform:none}}@keyframes float{50%{transform:translateY(-8px)}}@keyframes fall{to{transform:translate(35px,110vh) rotate(300deg)}}@keyframes burst{to{transform:translate(var(--x),var(--y)) scale(.3);opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petal,.burst{display:none}}
+</style></head><body><main id="book"><div id="petals"></div><div class="top"><small>Our story · Then & now</small><button class="quiet" id="music">♫ Play music</button></div><div class="progress"><i id="bar"></i></div><div class="frame"><div id="page"></div></div><div class="bottom"><button class="quiet" id="prev">← Previous</button><span class="count" id="count"></span><button class="quiet" id="home">↻ Restart</button></div></main><script>
+const $=x=>document.getElementById(x);const chapters=[
+["Especially for Anamika","💌","Before I became me,<br><i>there was you.</i>",`<p>Good morning, beautiful...</p><p>Oh wait! Again, just good morning? 🙈</p><p>Not today. Today, I want to take you back to where our story began.</p><div class="ornament">— ♡ —</div><p class="signature">A little journey through our memories.</p>`,"Come with me, beautiful"],
+["Chapter 01 · Where it all began","✨","One ordinary day.<br>One extraordinary girl.",`<div class="paper"><p>Darshak Sir's home.<br>A working party during our college days.</p><p>Who would have thought that meeting you there would become such an important part of my life's story?</p></div><p class="guj">એ મુલાકાત મારી જિંદગીના એક સુંદર અધ્યાયની શરૂઆત હતી.</p>`,"Remember our little place?"],
+["Chapter 02 · Our little corner","🌳🌷","GH-4 Central Garden.",`<p>Two or three meetings every week. Conversations about college, exams, life and everything in between.</p><div class="paper"><p>You listened to me. You understood my struggles. You cared about my future.</p><p>I don't remember exactly when I fell in love with you.</p><p><i>Perhaps it happened quietly, somewhere between all those conversations.</i></p></div>`,"And then there was Maths 3..."],
+["Chapter 03 · My favourite teacher","📚","Maths 3 was difficult.<br>Loving you wasn't. 🙈",`<p>While I struggled with college exams and difficult subjects, you were there to help me.</p><div class="paper"><p>You didn't just teach me maths.</p><p>You encouraged me and cared about my future even when I was still figuring it out.</p><p class="guj">મારા સપનાઓને સમજવા અને આગળ વધવામાં મદદ કરનાર તું હતી.</p></div>`,"Look how far we have come"],
+["Chapter 04 · My journey","💻🌟","From my first job<br>to TCS.",`<p>Today, I work at a multinational software company.</p><div class="paper"><p>But behind that journey are memories of a girl who helped me with my studies, cared about my career and helped me get my first job.</p><p>I may not thank you enough.</p><p><strong>But I have never forgotten your contribution to my life.</strong></p></div><p class="guj">મારી સફળતાની સફરમાં તારો ફાળો હું ક્યારેય ભૂલી શકું નહીં.</p>`,"You, through my eyes"],
+["Chapter 05 · Everything I admire","🌹","Beautiful is only<br>the beginning.",`<div class="paper"><p>Your caring nature.<br>Your honesty.<br>Your kindness.<br>The way you help others.<br>The way you always listen.</p><p>And yes, your beautiful smile, your style and your elegance.</p></div><p>Your beauty catches my eyes. Your heart keeps my attention.</p><p class="guj">તારો ચહેરો સુંદર છે, પણ તારું દિલ એના કરતાં પણ વધારે સુંદર છે.</p>`,"Some memories never fade"],
+["Chapter 06 · Just between us","💗","Some moments<br>need no words.",`<p>A particular day. A special surprise. A memory that still makes me smile.</p><div class="paper"><p>Our first kiss.</p><p>I don't need to explain every detail. Some memories belong only to the two people who lived them.</p><p class="signature">And yes, beautiful, I still remember. ♡</p></div><p class="guj">કેટલીક યાદો શબ્દોમાં નહીં, દિલમાં સાચવવાની હોય છે.</p>`,"One more beautiful evening"],
+["Chapter 07 · Coffee with you","☕🌙","If only coffee cups<br>could remember...",`<p>That evening when we went for coffee and spent three or four hours together until late at night.</p><div class="paper"><p>I remember your care, your company and how special it felt to spend that time with you.</p><p>If I could revisit that evening, I'd happily order another coffee just to sit beside you a little longer.</p></div>`,"The man I want to become"],
+["Chapter 08 · Growing together","🦋","You see a better<br>version of me.",`<p>Back then, you cared about my education and career. Today, you encourage me to dress better, groom myself and dream bigger.</p><div class="paper"><p>I want to become more confident, ambitious, thoughtful and intentional.</p><p>You have inspired me to think about the kind of man I want to become.</p></div><p>Not just promises. Real progress, little by little.</p>`,"Something I want to tell you"],
+["Chapter 09 · Beyond GM & GN","💌","Love deserves<br>more than a routine.",`<p>I know sometimes I make our conversations feel like the same routine.</p><p>Good morning. Good night.</p><div class="paper"><p>Distance may limit what I can do in person, but it doesn't limit how thoughtfully I can care for you.</p><p>I want to initiate more, surprise you more and create beautiful little moments together.</p><p>This is one small beginning. My actions should tell the rest of the story.</p></div><p class="guj">મારી લાગણી ફક્ત શબ્દોમાં નહીં, મારા પ્રયત્નોમાં પણ દેખાય એવું હું ઇચ્છું છું.</p>`,"Surprise time! 🎀"],
+["Chapter 10 · Your little boutique","🎀","Special delivery<br>for my favourite girl.",`<p>No address needed. Just a little affection from across the distance.</p><div class="gifts"><button class="gift" data-gift="flowers"><span>💐</span>Flowers</button><button class="gift" data-gift="coffee"><span>☕</span>Coffee</button><button class="gift" data-gift="bear"><span>🧸</span>A hug</button><button class="gift" data-gift="crown"><span>👑</span>A crown</button></div><div class="paper" id="gift">Choose a gift to unwrap. ♡</div>`,"Your secret letter awaits"],
+["Chapter 11 · From my heart","💌","A letter for Anamika.",`<p>Some words deserve their own little envelope.</p><button id="seal">Open my love letter ♥</button><div class="paper" id="letter" hidden><p><i>My dearest Anamika,</i></p><p>Before I had a career, before my first job, before TCS, there was you.</p><p>There was a girl who sat with me in a garden, listened to me, helped me with my studies and cared about my future.</p><p>Years later, that same girl still inspires me to become better.</p><p>I admire your beauty, but I treasure your kindness. I love our memories, but I also want to create new ones.</p><p>Thank you for being such an important part of my journey.</p><p class="guj">તું મારી જિંદગીની માત્ર એક સુંદર યાદ નથી, મારી સફરનો એક અમૂલ્ય ભાગ છે.</p><p class="signature">With all my love,<br>The boy from GH-4 Central Garden. ♡</p><button id="finish">One last question...</button></div>`,""],
+["Our story continues","💖","In a world full of<br>beautiful things...",`<h2>You're still my favourite.</h2><p>From college conversations to late-night coffee.<br>From Maths 3 to my first job.<br>From then, to now.</p><p>Did I finally manage to do something better than just saying good morning?</p><button id="smile">Yes, you made me smile 🥰</button><button class="quiet" id="bonus">One more surprise 🙈</button><div id="answer"></div><p class="signature">Good morning, good night,<br>and everything beautiful in between.</p>`,""]];
+let page=0;for(let i=0;i<20;i++){let e=document.createElement('span');e.className='petal';e.textContent=['❀','♡','🌸','🦋','✧'][i%5];e.style.left=Math.random()*100+'%';e.style.animationDuration=12+Math.random()*15+'s';e.style.animationDelay=-Math.random()*25+'s';$('petals').append(e)}function burst(){for(let i=0;i<26;i++){let e=document.createElement('span');e.className='burst';e.textContent=['♡','🌸','✧','💗'][i%4];e.style.left='50%';e.style.top='45%';e.style.setProperty('--x',(Math.random()-.5)*400+'px');e.style.setProperty('--y',(Math.random()-.8)*400+'px');$('book').append(e);setTimeout(()=>e.remove(),1600)}}function advance(){if(page===0&&!muted)start();page=Math.min(page+1,12);render();burst()}function render(){let c=chapters[page];$('page').innerHTML=`<div class="page"><small>${c[0]}</small><div class="art">${c[1]}</div><${page===0?'h1':'h2'}>${c[2]}</${page===0?'h1':'h2'}>${c[3]}${c[4]?'<button id="next">'+c[4]+' ♡</button>':''}</div>`;$('bar').style.width=(page+1)/13*100+'%';$('count').textContent=(page+1)+' / 13';$('prev').style.visibility=page?'visible':'hidden';if($('next'))$('next').onclick=advance;if($('finish'))$('finish').onclick=advance;if($('seal'))$('seal').onclick=()=>{$('letter').hidden=false;$('seal').hidden=true;burst()};document.querySelectorAll('[data-gift]').forEach(b=>b.onclick=()=>{let g={flowers:'💐<br>A bouquet for the girl whose heart is even more beautiful than her face.',coffee:'☕<br>One coffee date voucher. Unlimited conversations. No hurry to leave.',bear:'🧸💗<br>A warm hug, sent across all those miles.',crown:'👑<br>For my queen of elegance and kindness.'};$('gift').innerHTML='<p>'+g[b.dataset.gift]+'</p>';burst()});if($('smile'))$('smile').onclick=()=>{$('answer').innerHTML='<div class="paper"><h2>Mission accomplished! 💕</h2><p>That little smile was the whole reason I made this.</p></div>';burst()};if($('bonus'))$('bonus').onclick=()=>{$('answer').innerHTML='<div class="paper"><p>🌳 If I could return to college for just one day, I would choose another evening at GH-4 Central Garden with you.</p></div>';burst()};window.scrollTo(0,0)}$('prev').onclick=()=>{page=Math.max(0,page-1);render()};$('home').onclick=()=>{page=0;render()};
+let ctx,bus,playing=false,muted=false,timer,step=0;const chords=[[48,55,60,64,67],[47,55,59,62,67],[45,52,57,60,64],[41,48,53,57,60],[43,50,55,59,62],[45,52,57,60,64],[41,48,53,60,64],[43,50,55,59,62]];const melody=[76,null,79,81,79,null,76,null,74,76,79,null,74,null,71,null,72,null,76,79,81,null,79,76,72,null,69,72,76,null,72,null,74,null,79,83,81,79,null,74,76,null,81,84,83,null,79,null,76,null,72,76,79,null,76,72,74,null,71,74,67,null,null,null];function tone(m,t,d,v,type,a){if(m===null)return;let o=ctx.createOscillator(),g=ctx.createGain(),f=ctx.createBiquadFilter();o.type=type;o.frequency.value=440*2**((m-69)/12);f.type='lowpass';f.frequency.value=type==='triangle'?1500:4000;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+a);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(f);f.connect(g);g.connect(bus);o.start(t);o.stop(t+d+.1)}function tick(){if(!playing)return;let t=ctx.currentTime,c=chords[Math.floor(step/8)%8];if(step%8===0){c.forEach((m,i)=>{tone(m,t+i*.05,6.8,.014,'sine',1.2);tone(m+12,t,6.8,.004,'triangle',1.5)});tone(c[0]-12,t,5,.018,'sine',.7)}let m=melody[step%64];tone(m,t,3,.045,'sine',.04);tone(m===null?null:m+12,t,1.5,.005,'sine',.03);tone(c[[0,2,1,3,2,4,1,3][step%8]]+12,t+.22,2.4,.012,'sine',.07);step++;timer=setTimeout(tick,740)}async function start(){if(playing)return;try{if(!ctx){ctx=new(window.AudioContext||window.webkitAudioContext)();bus=ctx.createGain();bus.gain.value=.65;bus.connect(ctx.destination);let rev=ctx.createConvolver(),len=ctx.sampleRate*3.5,buf=ctx.createBuffer(2,len,ctx.sampleRate);for(let c=0;c<2;c++){let a=buf.getChannelData(c);for(let i=0;i<len;i++)a[i]=(Math.random()*2-1)*Math.pow(1-i/len,3)}rev.buffer=buf;let wet=ctx.createGain();wet.gain.value=.28;bus.connect(rev);rev.connect(wet);wet.connect(ctx.destination)}await ctx.resume();if(playing)return;playing=true;$('music').textContent='Ⅱ Pause music';tick()}catch(e){$('music').textContent='Audio unavailable'}}$('music').onclick=()=>{if(playing){muted=true;playing=false;clearTimeout(timer);ctx.suspend();$('music').textContent='♫ Play music'}else{muted=false;start()}};render();
+</script></body></html>
